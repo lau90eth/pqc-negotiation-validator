@@ -1,0 +1,57 @@
+# Tier 1 — Global Tech & Cloud
+cloudflare.com
+google.com
+amazon.com
+microsoft.com
+apple.com
+github.com
+fastly.com
+akamai.com
+aws.amazon.com
+azure.microsoft.com
+gcp.google.com
+
+# Tier 2 — Financial & Crypto
+visa.com
+mastercard.com
+paypal.com
+coinbase.com
+kraken.com
+binance.com
+bancaditalia.it
+ecb.europa.eu
+
+# Tier 3 — Italian Government & Critical Infrastructure
+governo.it
+agid.gov.it
+agenziaentrate.gov.it
+inps.it
+poste.it
+pagopa.gov.it
+interno.gov.it
+difesa.it
+poliziadistato.it
+terna.it
+enel.com
+aruba.it
+register.it
+
+# Tier 4 — Universities & Healthcare
+unimi.it
+unibo.it
+uniroma1.it
+polimi.it
+policlinico.mi.it
+aou-careggi.toscana.it
+
+# Tier 5 — Privacy & VPN
+protonvpn.com
+mullvad.net
+nordvpn.com
+torproject.org
+
+# Tier 6 — Social & Media
+meta.com
+x.com
+tiktok.com
+netflix.com
