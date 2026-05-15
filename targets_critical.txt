@@ -1,0 +1,79 @@
+# Sanità — dati sanitari, prenotazioni, FSE
+fascicolosanitario.gov.it
+sanita.gov.it
+salute.gov.it
+regione.lombardia.it/epicentro
+asst-papa-giovanni23.it
+policlinico.mi.it
+aosp.bo.it
+aou-careggi.toscana.it
+ospedalepediatricobambinogesu.it
+humanitas.it
+# Biglietterie & Eventi — pagamenti, dati personali, QR code
+trenitalia.com
+italotreno.it
+ticketone.it
+eventim.it
+stubhub.it
+ticketmaster.it
+vivaticket.com
+teatroallascala.it
+arena.it
+# E-commerce & Food Delivery — carte di credito, indirizzi
+justeat.it
+deliveroo.it
+glovoapp.com
+subito.it
+ebay.it
+zalando.it
+yoox.com
+esselungaacasa.it
+carrefour.it
+coop.it
+# Fintech & Banche — IBAN, transazioni, KYC
+satispay.com
+hype.it
+buddybank.com
+widiba.it
+webank.it
+finecobank.com
+mediolanum.it
+unicredit.it
+intesasanpaolo.com
+montepaschi.it
+# Identità Digitale & SPID/CIE
+spid.gov.it
+cie.interno.gov.it
+anagrafe.gov.it
+anpr.inps.it
+# Utility & Telecom — bollette, contratti, dati anagrafici
+enel.it
+enel.com
+windtre.it
+vodafone.it
+tim.it
+iliad.it
+fastweb.it
+tiscali.it
+# Trasporti & Mobilità — abbonamenti, posizione GPS
+atm.it
+tper.it
+romamobilita.it
+anm.it
+gtt.to.it
+# Gaming & Scommesse — wallet, dati fiscali
+lottomatica.it
+sisal.it
+snai.it
+bet365.it
+pokerstars.it
+steam.com
+epicgames.com
+# EdTech & Lavoro — CV, dati fiscali, certificati
+linkedin.com
+indeed.com
+infojobs.it
+universitaly.it
+coursera.org
+udemy.com
+enjoy.eni.com

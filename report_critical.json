@@ -1,0 +1,1990 @@
+[
+  {
+    "host": "regione.lombardia.it/epicentro",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.547716Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "asst-papa-giovanni23.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.550713Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "sanita.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.543496Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "ospedalepediatricobambinogesu.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.909285Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "aou-careggi.toscana.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.907993Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "salute.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.545273Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "policlinico.mi.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.555421Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "fascicolosanitario.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.564939Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "trenitalia.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:43.361190Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "italotreno.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:43.566832Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "ticketone.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:43.570663Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "humanitas.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:43.265191Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "teatroallascala.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:44.692356Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "ticketmaster.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:44.360818Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "stubhub.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:44.305304Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "deliveroo.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:45.523659Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "vivaticket.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:44.457337Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "justeat.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:45.409812Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "subito.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:46.639050Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "ebay.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:46.640682Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "yoox.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:47.874732Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "esselungaacasa.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:49.097125Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "carrefour.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:50.323427Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "coop.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:51.757049Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "aosp.bo.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:42.657869Z",
+    "baseline_tls13": false,
+    "tests": [],
+    "baseline_status": "TIMEOUT"
+  },
+  {
+    "host": "glovoapp.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:46.637918Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "eventim.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:43.686052Z",
+    "baseline_tls13": false,
+    "tests": [],
+    "baseline_status": "TIMEOUT"
+  },
+  {
+    "host": "hype.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:57.678461Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "widiba.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:58.707618Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "webank.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:58.782830Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "buddybank.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:58.208144Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "finecobank.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:59.848343Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "arena.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:45.078604Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "TIMEOUT",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "montepaschi.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:01.171996Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "unicredit.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:00.567438Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "mediolanum.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:00.360709Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "intesasanpaolo.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:01.012555Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "cie.interno.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:01.816266Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "anagrafe.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:01.998678Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "spid.gov.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:01.572455Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "anpr.inps.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:02.162947Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "enel.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:02.181464Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "enel.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:02.407121Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "zalando.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:47.661711Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "TIMEOUT",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "windtre.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:02.621132Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "vodafone.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:02.621449Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "iliad.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:03.584829Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "fastweb.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:03.703423Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "atm.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:03.932940Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "tiscali.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:03.863769Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "tim.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:03.502476Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "anm.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:04.703505Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "tper.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:04.449198Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "sisal.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:05.040627Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "romamobilita.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:04.479644Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "lottomatica.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:05.035783Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "gtt.to.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:04.732310Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "snai.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:05.243702Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "bet365.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:06.041388Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "linkedin.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:06.319142Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "pokerstars.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:06.054012Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "indeed.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:07.004775Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "universitaly.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:07.728451Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "steam.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:06.197879Z",
+    "baseline_tls13": false,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_TLS13",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "NO_TLS13"
+  },
+  {
+    "host": "epicgames.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:06.294733Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "satispay.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:34:52.986434Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "TIMEOUT",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "udemy.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:08.079179Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "enjoy.eni.com",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:08.986949Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "infojobs.it",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:07.322331Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "NO_PQC_GROUP",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  },
+  {
+    "host": "coursera.org",
+    "port": 443,
+    "timestamp": "2026-05-15T08:35:07.880131Z",
+    "baseline_tls13": true,
+    "tests": [
+      {
+        "group": "X25519MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP256r1MLKEM768",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "X448MLKEM1024",
+        "status": "OK",
+        "negotiated": "PQC"
+      },
+      {
+        "group": "SecP384r1MLKEM1024",
+        "status": "TIMEOUT",
+        "negotiated": "-"
+      }
+    ],
+    "baseline_status": "TLS13_OK"
+  }
+]
